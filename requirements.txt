@@ -1,0 +1,13 @@
+# Python runtime and training dependencies for Maya (Qwen3 4B local companion)
+# Runtime (CPU / Ollama client + TUI + screen perception + tokenizer):
+pillow>=11.0.0
+prompt-toolkit>=3.0.48
+tokenizers>=0.21.0
+huggingface-hub>=0.28.0
+
+# Training / weight-editing / activation-probing (install CUDA PyTorch first on Windows/NVIDIA):
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+accelerate>=1.0.0
+gguf>=0.17.0
+numpy>=2.0.0
+transformers>=4.57.0

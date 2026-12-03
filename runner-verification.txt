@@ -1,0 +1,4 @@
+Ran python.py. Saved from-python.txt. python-pass
+Ran power.ps1. Saved from-power.txt. power-pass
+Ran script.js. Saved from-js.txt. js-pass
+PASS mixed file types, real isolated scripts, persistent writes, recoverable deletion, and no host drive/network.
